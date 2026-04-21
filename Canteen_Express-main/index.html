@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canteen Express - Staff Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="choiceScreen" style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; text-align: center;">
+        <div class="login-container">
+            <div class="login-card">
+<div class="login-logo">Canteen</div>
+                <h1 class="login-title">Canteen Express</h1>
+                <p class="login-subtitle">Choose Login Type</p>
+                
+                <div id="errorMsg" class="error-msg" style="display: none;"></div>
+
+                <div style="display: flex; flex-direction: column; gap: 20px; max-width: 400px; width: 100%;">
+                    <button class="login-btn" style="background: linear-gradient(135deg, #28a745, #20c997);" onclick="showStaffLogin()">
+                        <i class="fas fa-user-tie"></i> 👨‍💼 Staff Login
+                    </button>
+                    <button class="login-btn" style="background: linear-gradient(135deg, #007bff, #0056b3);" onclick="goToUserDashboard()">
+                        <i class="fas fa-user"></i> 👤 Quick Order (No Login)
+                    </button>
+                </div>
+                
+                <!-- Staff Login Form (Hidden) -->
+                <div id="staffLoginForm" style="display: none; margin-top: 20px;">
+                    <div class="form-group">
+                        <i class="fas fa-user form-icon"></i>
+                        <input type="text" class="form-input" id="username" placeholder="Username">
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock form-icon"></i>
+                        <input type="password" class="form-input" id="password" placeholder="Password">
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: 20px;">
+                        <button class="login-btn" onclick="staffLogin()" style="flex: 1; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-sign-in-alt"></i> Login
+                        </button>
+                        <button class="login-btn" onclick="hideStaffLogin()" style="flex: 1; background: #6c757d;">
+                            <i class="fas fa-times"></i> Cancel
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
